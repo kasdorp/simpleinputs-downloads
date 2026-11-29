@@ -1,10 +1,12 @@
 {
-  "version": "3.2.0",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v3.2.0/SimpleInputs-3.2.0-win64.zip",
-  "sha256": "C0C3F2919F717DDE0EDC134AFE416C2A28A8A2E2056C6F1C3A3EFDF21433D6DE",
+  "version": "3.3.0",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v3.3.0/SimpleInputs-3.3.0-win64.zip",
+  "sha256": "F41E63F381AEB9B0B79D18EF6364C737E54778841F464CEDA69B8A593D288FD6",
   "added": [
-    "A third person view in lap analysis: the camera follows behind your car, with the compared lap's car where it was at the same moment",
-    "MoTeC i2 logs (.ld) open as the compared lap: the fastest lap is laid over yours on the charts and the map"
+    "A Statistics page for LMU, from LMU BoP Tourism: where your best lap and race pace sit among all drivers, the class's cars at the circuit with setup laps, pick, win and podium rates (sortable), your car's BoP and car strength"
   ],
-  "fixed": []
+  "fixed": [
+    "Relatives no longer runs 2-4 seconds behind online: the cars move with the telemetry, not the server's late positions",
+    "Cars in custom liveries show their own number, team and maker in Standings and Relatives instead of #397"
+  ]
 }
