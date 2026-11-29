@@ -1,12 +1,9 @@
 {
-  "version": "3.3.0",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v3.3.0/SimpleInputs-3.3.0-win64.zip",
-  "sha256": "F41E63F381AEB9B0B79D18EF6364C737E54778841F464CEDA69B8A593D288FD6",
+  "version": "3.3.1",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v3.3.1/SimpleInputs-3.3.1-win64.zip",
+  "sha256": "F7EDF313B94CAB267CF760D66A069A992EFB90F9696362A69ED3D0CF6989C968",
   "added": [
-    "A Statistics page for LMU, from LMU BoP Tourism: where your best lap and race pace sit among all drivers, the class's cars at the circuit with setup laps, pick, win and podium rates (sortable), your car's BoP and car strength"
+    "Show overlays while the game is closed, on the Visibility tab: off by default, the widgets leave the screen with the game; a widget unlocked to be moved shows either way"
   ],
-  "fixed": [
-    "Relatives no longer runs 2-4 seconds behind online: the cars move with the telemetry, not the server's late positions",
-    "Cars in custom liveries show their own number, team and maker in Standings and Relatives instead of #397"
-  ]
+  "fixed": []
 }
