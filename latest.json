@@ -1,9 +1,11 @@
 {
-  "version": "3.3.1",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v3.3.1/SimpleInputs-3.3.1-win64.zip",
-  "sha256": "F7EDF313B94CAB267CF760D66A069A992EFB90F9696362A69ED3D0CF6989C968",
+  "version": "3.3.2",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v3.3.2/SimpleInputs-3.3.2-win64.zip",
+  "sha256": "21B9AF52D5EC39BE9942A67134AC89B785F4411B1934CC27CF603C879D69823F",
   "added": [
-    "Show overlays while the game is closed, on the Visibility tab: off by default, the widgets leave the screen with the game; a widget unlocked to be moved shows either way"
+    "Reset positions: widgets lost off the screen come back to the middle of the main screen, all at once or one by one"
   ],
-  "fixed": []
+  "fixed": [
+    "The third person view puts the road's sides where the view from above does, so the line runs along the same edge"
+  ]
 }
