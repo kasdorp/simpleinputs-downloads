@@ -1,11 +1,16 @@
 {
-  "version": "3.3.2",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v3.3.2/SimpleInputs-3.3.2-win64.zip",
-  "sha256": "21B9AF52D5EC39BE9942A67134AC89B785F4411B1934CC27CF603C879D69823F",
+  "version": "4.0.0",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.0.0/SimpleInputs-4.0.0-win64.zip",
+  "sha256": "A11D7543FC421588D45257E259DE9C2098198BA2378A3E7B456493B6325C760F",
   "added": [
-    "Reset positions: widgets lost off the screen come back to the middle of the main screen, all at once or one by one"
+    "An account: sign in with a code sent by e-mail. Everything that worked without one still does",
+    "Other drivers' laps in Best laps, on your track in your car, to compare with yours",
+    "Share my laps in the profile, off to begin with: others see your best lap on each track in each car, with your nickname",
+    "Weather: the Strip style, with a plate that slides out when the surface is about to change",
+    "Damage: the Minimal style; Outline is gone, Blocks opens instead",
+    "iRacing: the road in lap analysis is drawn from the official map of the track"
   ],
   "fixed": [
-    "The third person view puts the road's sides where the view from above does, so the line runs along the same edge"
+    "iRacing laps showed the time and the line of the lap before; older recordings get their own times back"
   ]
 }
