@@ -1,17 +1,15 @@
 {
-  "version": "4.1.0",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.1.0/SimpleInputs-4.1.0-win64.zip",
-  "sha256": "77C045692C5A8D6335DBBC5893DD9D4192B6FC14883228C597B2EBCF2D103236",
+  "version": "4.1.1",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.1.1/SimpleInputs-4.1.1-win64.zip",
+  "sha256": "A096B465D7BF5DDA14FBB926C7D5B2CE98DEAB691B82FE02E42BBD1816CD14CB",
   "added": [
-    "Lap analysis: the third person view is 3D, with the car's springs and downforce",
-    "The lap's line turns red under braking; each corner shows your speed and the reference's",
-    "A new mark and the Blue theme, the default for new drivers",
-    "RPM Panel Dash: lights like a team's dash, with their own colours",
-    "The profile lists the laps you share"
+    "Delete your shared laps one by one in the profile",
+    "iRacing: the lap's line from the game's .ibt file by GPS, found after the session by itself",
+    "The map from above shows the corners' kerbs when zoomed in",
+    "Third person view: the brake pedal's percent on the road beside your car",
+    "Session cards in timing colours: purple for the session's fastest lap, green for your own"
   ],
   "fixed": [
-    "Setups for Portimao, COTA and Paul Ricard now go to the folders the game reads; installed ones are moved",
-    "In a session in two cars, only one car's lap was shared",
-    "A crash on the flat map when opening a longer track after a shorter one"
+    "Labels in sentence case, blue only on the main button, readable faint text in the Blue theme"
   ]
 }
