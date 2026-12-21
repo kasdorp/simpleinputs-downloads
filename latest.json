@@ -1,15 +1,14 @@
 {
-  "version": "4.1.1",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.1.1/SimpleInputs-4.1.1-win64.zip",
-  "sha256": "A096B465D7BF5DDA14FBB926C7D5B2CE98DEAB691B82FE02E42BBD1816CD14CB",
+  "version": "4.2.0",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.2.0/SimpleInputs-4.2.0-win64.zip",
+  "sha256": "E9693ED80306B79DF9807EAD229B53EC6DFFDF141E62C9B1F7CA46F1515295CA",
   "added": [
-    "Delete your shared laps one by one in the profile",
-    "iRacing: the lap's line from the game's .ibt file by GPS, found after the session by itself",
-    "The map from above shows the corners' kerbs when zoomed in",
-    "Third person view: the brake pedal's percent on the road beside your car",
-    "Session cards in timing colours: purple for the session's fastest lap, green for your own"
+    "RPM Panel: the Stint style in place of Tiles: gears, laps, and how long the fuel and the energy last",
+    "The Stint style's lights spell PIT LIMITER under the limiter",
+    "Sector Time: choose the sessions it shows in",
+    "Flags and Fuel are in the Free plan"
   ],
   "fixed": [
-    "Labels in sentence case, blue only on the main button, readable faint text in the Blue theme"
+    "The car you compare a lap with drives smoothly instead of in jerks"
   ]
 }
