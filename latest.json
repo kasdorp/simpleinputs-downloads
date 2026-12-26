@@ -1,14 +1,13 @@
 {
-  "version": "4.2.0",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.2.0/SimpleInputs-4.2.0-win64.zip",
-  "sha256": "E9693ED80306B79DF9807EAD229B53EC6DFFDF141E62C9B1F7CA46F1515295CA",
+  "version": "4.3.0",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.3.0/SimpleInputs-4.3.0-win64.zip",
+  "sha256": "96A86038DBD4409AA239435FC00F5D907CF6AC3E80898F837E3F7E2CB19C7A47",
   "added": [
-    "RPM Panel: the Stint style in place of Tiles: gears, laps, and how long the fuel and the energy last",
-    "The Stint style's lights spell PIT LIMITER under the limiter",
-    "Sector Time: choose the sessions it shows in",
-    "Flags and Fuel are in the Free plan"
+    "Lap analysis, 3D view: all 10 LMGT3 cars and 13 hypercars of LMU have models of their own",
+    "Fuel: the Cells and Slim styles, smaller than Classic and with more on them",
+    "Tray menu: hide and bring back all overlays at once",
+    "Themes: a sample of each in the list, and the mark takes the theme's colours",
+    "At startup the app also learns the day the plans go on sale"
   ],
-  "fixed": [
-    "The car you compare a lap with drives smoothly instead of in jerks"
-  ]
+  "fixed": []
 }
