@@ -1,13 +1,12 @@
 {
-  "version": "4.3.0",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.3.0/SimpleInputs-4.3.0-win64.zip",
-  "sha256": "96A86038DBD4409AA239435FC00F5D907CF6AC3E80898F837E3F7E2CB19C7A47",
+  "version": "4.3.1",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.3.1/SimpleInputs-4.3.1-win64.zip",
+  "sha256": "CBCCF7466C1FE81856B7196B0D22C79005FE514C95FDDD7B311FB2796A0F1A6A",
+  "plansFrom": "2026-12-28",
   "added": [
-    "Lap analysis, 3D view: all 10 LMGT3 cars and 13 hypercars of LMU have models of their own",
-    "Fuel: the Cells and Slim styles, smaller than Classic and with more on them",
-    "Tray menu: hide and bring back all overlays at once",
-    "Themes: a sample of each in the list, and the mark takes the theme's colours",
-    "At startup the app also learns the day the plans go on sale"
+    "Pro goes on sale on 28 December. Until then everything is open to everyone",
+    "Subscribing to Pro: the app offers to link Telegram first, and Pro comes on by itself once you pay",
+    "Lifetime: how to reach the developer, who gives it out"
   ],
   "fixed": []
 }
