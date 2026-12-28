@@ -1,12 +1,19 @@
 {
-  "version": "4.3.1",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.3.1/SimpleInputs-4.3.1-win64.zip",
-  "sha256": "CBCCF7466C1FE81856B7196B0D22C79005FE514C95FDDD7B311FB2796A0F1A6A",
+  "version": "4.4.0",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.4.0/SimpleInputs-4.4.0-win64.zip",
+  "sha256": "F2DA13D58E7D4AF9831CE1F3FFE07D1926F8491D03EC37F67A602B60D9DA2FF5",
   "plansFrom": "2026-12-28",
   "added": [
-    "Pro goes on sale on 28 December. Until then everything is open to everyone",
-    "Subscribing to Pro: the app offers to link Telegram first, and Pro comes on by itself once you pay",
-    "Lifetime: how to reach the developer, who gives it out"
+    "A new Setup page (beta, Le Mans Ultimate): it says where the car understeers or oversteers, gives up to three changes in the garage's own values and writes them into the garage as a new file",
+    "Lap analysis from above: real car models, braking in red, brake percent with a bar, sector lines and times",
+    "Third person view: the SimpleInputs livery on all 24 cars, in the colour of your line",
+    "Errors are written to errors.txt in the app's data folder: send it to us if something is wrong"
   ],
-  "fixed": []
+  "fixed": [
+    "The app could close when the game sent an unexpected answer, for example while loading",
+    "Settings are saved as you go, and a damaged file no longer resets everything",
+    "A widget that is off remembers its place, and a preset no longer changes the language and the game",
+    "Numbers with a point in every widget, whatever the Windows language",
+    "The lap page in a small window: buttons covered the Lap / Setup switch"
+  ]
 }
