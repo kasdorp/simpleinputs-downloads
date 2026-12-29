@@ -1,19 +1,16 @@
 {
-  "version": "4.4.0",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.4.0/SimpleInputs-4.4.0-win64.zip",
-  "sha256": "F2DA13D58E7D4AF9831CE1F3FFE07D1926F8491D03EC37F67A602B60D9DA2FF5",
+  "version": "4.5.0",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.5.0/SimpleInputs-4.5.0-win64.zip",
+  "sha256": "581EA5F4A6DF72DF5E08B307EC9CC8E2452164BCB438C61F1DC2763C80FE2D1E",
   "plansFrom": "2026-12-28",
   "added": [
-    "A new Setup page (beta, Le Mans Ultimate): it says where the car understeers or oversteers, gives up to three changes in the garage's own values and writes them into the garage as a new file",
-    "Lap analysis from above: real car models, braking in red, brake percent with a bar, sector lines and times",
-    "Third person view: the SimpleInputs livery on all 24 cars, in the colour of your line",
-    "Errors are written to errors.txt in the app's data folder: send it to us if something is wrong"
+    "Lap analysis: a \"Your lap / Compared\" switch next to View. The camera, the braking line, the replay and the corners go with the car you pick, from above and in third person",
+    "MoTeC: the brake pedal force out of the log, where the log has brake pressures",
+    "A figure only one lap has is in its car's colour, and what a MoTeC log does not hold is said so"
   ],
   "fixed": [
-    "The app could close when the game sent an unexpected answer, for example while loading",
-    "Settings are saved as you go, and a damaged file no longer resets everything",
-    "A widget that is off remembers its place, and a preset no longer changes the language and the game",
-    "Numbers with a point in every widget, whatever the Windows language",
-    "The lap page in a small window: buttons covered the Lap / Setup switch"
+    "MoTeC logs: some cars went over 900 km/h and pedals were either 0 or 100%. Open your old logs once more",
+    "MoTeC logs: the car drives its own line and has its real name instead of just \"GT3\"",
+    "The gap between two laps is more exact in slow corners"
   ]
 }
