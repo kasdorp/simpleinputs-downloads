@@ -1,16 +1,20 @@
 {
-  "version": "4.5.0",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.5.0/SimpleInputs-4.5.0-win64.zip",
-  "sha256": "581EA5F4A6DF72DF5E08B307EC9CC8E2452164BCB438C61F1DC2763C80FE2D1E",
+  "version": "4.5.1",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.5.1/SimpleInputs-4.5.1-win64.zip",
+  "sha256": "B2CCABADEBADED86E6580AB95C18026D6E23143C775692EE9B595BDB6B5A035E",
   "plansFrom": "2026-12-28",
   "added": [
-    "Lap analysis: a \"Your lap / Compared\" switch next to View. The camera, the braking line, the replay and the corners go with the car you pick, from above and in third person",
-    "MoTeC: the brake pedal force out of the log, where the log has brake pressures",
-    "A figure only one lap has is in its car's colour, and what a MoTeC log does not hold is said so"
+    "Track Map: about half the CPU load",
+    "3D view: the Oreca 07 has real headlamps"
   ],
   "fixed": [
-    "MoTeC logs: some cars went over 900 km/h and pedals were either 0 or 100%. Open your old logs once more",
-    "MoTeC logs: the car drives its own line and has its real name instead of just \"GT3\"",
-    "The gap between two laps is more exact in slow corners"
+    "The gap in LMU practice and qualifying is the gap in best laps, no longer a random number",
+    "The blue flag names the car that is lapping you, not the nearest one",
+    "No false yellow flag on the starting grid",
+    "LAP INVALIDATED shows at once instead of seconds later",
+    "No extra lap is added after the finish, and rivals' energy use counts whole laps only",
+    "Table: the clock runs on the grid too, and long gaps are shown whole",
+    "Track Map: two-digit places are shown whole",
+    "The app remembers its window size"
   ]
 }
