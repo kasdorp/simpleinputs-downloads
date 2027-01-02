@@ -1,20 +1,18 @@
 {
-  "version": "4.5.1",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v4.5.1/SimpleInputs-4.5.1-win64.zip",
-  "sha256": "B2CCABADEBADED86E6580AB95C18026D6E23143C775692EE9B595BDB6B5A035E",
+  "version": "5.0.0",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v5.0.0/SimpleInputs-5.0.0-win64.zip",
+  "sha256": "32D331ED020B4D06258F4E3D618FE24E2908131B8C33FED064E576D183DD056D",
   "plansFrom": "2026-12-28",
   "added": [
-    "Track Map: about half the CPU load",
-    "3D view: the Oreca 07 has real headlamps"
+    "Every widget in one look: one font, one plate, one set of colours. Colours you picked yourself stay",
+    "Delta Bar: choose the lap to compare with: the session's best, your best ever or other drivers' best",
+    "Widgets are drawn by the processor, which leaves the graphics card to the game",
+    "Hidden widgets are updated far less often"
   ],
   "fixed": [
-    "The gap in LMU practice and qualifying is the gap in best laps, no longer a random number",
-    "The blue flag names the car that is lapping you, not the nearest one",
-    "No false yellow flag on the starting grid",
-    "LAP INVALIDATED shows at once instead of seconds later",
-    "No extra lap is added after the finish, and rivals' energy use counts whole laps only",
-    "Table: the clock runs on the grid too, and long gaps are shown whole",
-    "Track Map: two-digit places are shown whole",
-    "The app remembers its window size"
+    "Lap comparison: the best lap ever is no longer taken from a car of another class",
+    "Inputs: the widget no longer grows wider when a pedal is fully down",
+    "Inputs: the gear stands exactly under the middle of the wheel",
+    "In Russian, lists of settings show what is chosen"
   ]
 }
