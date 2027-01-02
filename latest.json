@@ -1,11 +1,14 @@
 {
-  "version": "5.0.1",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v5.0.1/SimpleInputs-5.0.1-win64.zip",
-  "sha256": "5C068BA98303BBDFCC8571433BB7B8D6CC2B07986FCD17B22AA857DA94ADF715",
+  "version": "5.1.0",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v5.1.0/SimpleInputs-5.1.0-win64.zip",
+  "sha256": "146C7407AAD79E76547CDD111F16C06545D6BD1F00440CD977F109AA08E92568",
   "plansFrom": "2026-12-28",
-  "added": [],
-  "fixed": [
-    "Delta Bar: the gap to your best ever and to other drivers' best was off in the middle of the lap, by up to a quarter of a second. New laps keep the game's own clock, and the gap is right from line to line",
-    "Delta Bar: laps recorded before are closer than they were, and fully exact once you set a new best"
-  ]
+  "added": [
+    "New widget, Clock: your computer's time over the sky as it is now, with the sun by day and the moon in its real phase by night. Free for everyone",
+    "Overlays leave the screen on Alt+Tab and come back with the game. To keep them, switch on \"Show overlays after Alt+Tab\" in Visibility",
+    "Standings: the gap can be counted from your own car",
+    "Standings and Relatives, Table style: the place in class can be switched off",
+    "Standings and Relatives are only as wide as they need to be: a column switched off takes all its width with it"
+  ],
+  "fixed": []
 }
