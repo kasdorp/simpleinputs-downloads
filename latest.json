@@ -1,18 +1,11 @@
 {
-  "version": "5.0.0",
-  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v5.0.0/SimpleInputs-5.0.0-win64.zip",
-  "sha256": "32D331ED020B4D06258F4E3D618FE24E2908131B8C33FED064E576D183DD056D",
+  "version": "5.0.1",
+  "url": "https://github.com/kasdorp/simpleinputs-downloads/releases/download/v5.0.1/SimpleInputs-5.0.1-win64.zip",
+  "sha256": "5C068BA98303BBDFCC8571433BB7B8D6CC2B07986FCD17B22AA857DA94ADF715",
   "plansFrom": "2026-12-28",
-  "added": [
-    "Every widget in one look: one font, one plate, one set of colours. Colours you picked yourself stay",
-    "Delta Bar: choose the lap to compare with: the session's best, your best ever or other drivers' best",
-    "Widgets are drawn by the processor, which leaves the graphics card to the game",
-    "Hidden widgets are updated far less often"
-  ],
+  "added": [],
   "fixed": [
-    "Lap comparison: the best lap ever is no longer taken from a car of another class",
-    "Inputs: the widget no longer grows wider when a pedal is fully down",
-    "Inputs: the gear stands exactly under the middle of the wheel",
-    "In Russian, lists of settings show what is chosen"
+    "Delta Bar: the gap to your best ever and to other drivers' best was off in the middle of the lap, by up to a quarter of a second. New laps keep the game's own clock, and the gap is right from line to line",
+    "Delta Bar: laps recorded before are closer than they were, and fully exact once you set a new best"
   ]
 }
